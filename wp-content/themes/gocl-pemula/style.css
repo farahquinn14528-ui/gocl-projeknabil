@@ -285,6 +285,7 @@ p {
 	object-fit: cover;
 }
 
+.elementor-4 .elementor-element-1617e22 .e-con-inner,
 .elementor-6 .elementor-element-c412a70 .e-con-inner,
 .elementor-68 .elementor-element-c412a70 .e-con-inner {
 	display: grid;
@@ -292,6 +293,7 @@ p {
 	gap: 18px;
 }
 
+.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image,
 .elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image,
 .elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image {
 	width: 100%;
@@ -302,12 +304,14 @@ p {
 	transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
+.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image:hover,
 .elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image:hover,
 .elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image:hover {
 	transform: translateY(-2px);
 	box-shadow: 0 8px 20px rgba(20, 125, 118, 0.08);
 }
 
+.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image .widget-image-caption,
 .elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image .widget-image-caption,
 .elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image .widget-image-caption {
 	color: #3a5451;
@@ -316,6 +320,7 @@ p {
 	text-align: center;
 }
 
+.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image img[src*="produk-"],
 .elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image img[src*="produk-"],
 .elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image img[src*="produk-"] {
 	width: 100%;
@@ -381,6 +386,7 @@ p {
 }
 
 @media (max-width: 767px) {
+	.elementor-4 .elementor-element-1617e22 .e-con-inner,
 	.elementor-6 .elementor-element-c412a70 .e-con-inner,
 	.elementor-68 .elementor-element-c412a70 .e-con-inner {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -424,12 +430,14 @@ p {
 }
 
 @media (max-width: 599px) {
+	.elementor-4 .elementor-element-1617e22 .e-con-inner,
 	.elementor-6 .elementor-element-c412a70 .e-con-inner,
 	.elementor-68 .elementor-element-c412a70 .e-con-inner {
 		grid-template-columns: 1fr;
 	}
 
 	.elementor .elementor-widget-image img[src*="produk-"],
+	.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image img[src*="produk-"],
 	.elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image img[src*="produk-"],
 	.elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image img[src*="produk-"] {
 		height: 180px !important;
@@ -440,11 +448,13 @@ p {
 	a,
 	button,
 	.elementor .elementor-button,
+	.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image,
 	.elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image,
 	.elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image {
 		transition: none;
 	}
 
+	.elementor-4 .elementor-element-1617e22 .e-con-inner > .elementor-widget-image:hover,
 	.elementor-6 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image:hover,
 	.elementor-68 .elementor-element-c412a70 .e-con-inner > .elementor-widget-image:hover {
 		transform: none;
