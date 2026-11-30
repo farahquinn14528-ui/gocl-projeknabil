@@ -262,87 +262,25 @@ p {
 	margin: 0;
 }
 
-/* Konten Elementor */
-.elementor > .e-con.e-parent {
-	padding: 64px 0 !important;
-}
-
-.elementor > .e-con.e-parent:nth-child(even) {
-	background: #eef8f5 !important;
-}
-
-.page-id-4 .elementor > .e-con.e-parent:first-child {
-	padding: 32px 0 56px !important;
-}
-
-.elementor h1,
-.elementor h2,
-.elementor h3,
-.elementor h4 {
-	color: #147d76 !important;
-}
-
-.elementor h1 {
-	font-size: 40px !important;
-}
-
+/* Konten Elementor: warna, tombol, radius, dan jarak diatur di panel Elementor. */
 .elementor h2 {
 	display: inline-block;
-	font-size: 30px !important;
 	border-bottom: 2px solid #147d76;
 	padding-bottom: 8px;
 	margin-bottom: 24px;
 }
 
-.elementor h3 {
-	font-size: 20px !important;
-}
-
-.elementor p,
-.elementor .elementor-text-editor {
-	color: #3a5451;
-}
-
-.elementor-button {
-	background: #1c6bb0 !important;
-	color: #ffffff !important;
-	border-radius: 10px !important;
-	padding: 12px 24px !important;
-}
-
-.elementor-button:hover {
-	background: #147d76 !important;
-}
-
-.elementor .elementor-widget-image img {
-	border-radius: 14px;
-	border: 1px solid #e1ece8;
-}
-
-.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image {
-	width: 100% !important;
-}
-
 .page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
-	width: 100% !important;
 	height: 420px !important;
 	object-fit: cover;
 }
 
 .elementor .elementor-widget-image img[src*="produk-"] {
-	width: 100% !important;
 	height: 200px !important;
 	object-fit: cover;
 }
 
-.page-id-4 .elementor > .e-con.e-parent:nth-child(5) .elementor-widget-image,
-.page-id-6 .elementor-widget-image {
-	width: 31% !important;
-	flex: 0 0 31% !important;
-}
-
 .elementor .elementor-widget-image img[src*="about-"] {
-	width: 100% !important;
 	height: 320px !important;
 	object-fit: cover;
 }
@@ -372,8 +310,6 @@ p {
 	height: 140px !important;
 	object-fit: contain;
 	background: #ffffff;
-	border: 1px solid #e1ece8 !important;
-	border-radius: 14px;
 	padding: 12px;
 }
 
@@ -385,10 +321,6 @@ p {
 
 /* Layar kecil */
 @media (max-width: 900px) {
-	.elementor > .e-con.e-parent {
-		padding: 48px 0 !important;
-	}
-
 	.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
 		height: 300px !important;
 	}
@@ -397,29 +329,11 @@ p {
 	.footer-cols {
 		grid-template-columns: repeat(2, 1fr);
 	}
-
-	.page-id-4 .elementor > .e-con.e-parent:nth-child(5) .elementor-widget-image,
-	.page-id-6 .elementor-widget-image {
-		width: 48% !important;
-		flex: 0 0 48% !important;
-	}
 }
 
 @media (max-width: 600px) {
-	.elementor > .e-con.e-parent {
-		padding: 40px 0 !important;
-	}
-
 	.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
 		height: 240px !important;
-	}
-
-	.elementor h1 {
-		font-size: 28px !important;
-	}
-
-	.elementor h2 {
-		font-size: 24px !important;
 	}
 
 	.elementor-widget-image-gallery .gallery {
@@ -432,12 +346,6 @@ p {
 
 	.elementor-widget-image-gallery .gallery-icon img[src*="proyek-"] {
 		height: 150px !important;
-	}
-
-	.page-id-4 .elementor > .e-con.e-parent:nth-child(5) .elementor-widget-image,
-	.page-id-6 .elementor-widget-image {
-		width: 100% !important;
-		flex: 0 0 100% !important;
 	}
 
 	.elementor .elementor-widget-image img[src*="produk-"],

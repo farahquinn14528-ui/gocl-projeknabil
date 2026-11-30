@@ -27,7 +27,7 @@ Kamu minta tampilan dibuat lebih bagus, gambar dibetulkan, dan gaya diubah. Dari
 
 1. **CSS tema saja.** Paling kecil, tapi tidak bisa mengembalikan logo klien yang sudah dipotong jadi thumbnail 150×150. Tidak cukup untuk masalah gambar.
 2. **Ubah isi Elementor di database.** Gambar bisa diganti satu per satu, tapi menyentuh konten dan sulit dibatalkan.
-3. **Filter ukuran galeri di `functions.php` ditambah CSS tema** (dipilih). Galeri WordPress defaultnya memakai thumbnail kotak. Filter mengubah ukuran bawaan ke `large`, lalu CSS mengatur kotak gambar yang seragam. Tidak menyentuh isi Elementor, dan perubahannya dua baris PHP.
+3. **Pengaturan Elementor sebagai sumber gaya, dibantu filter galeri dan CSS tema** (dipilih). Warna, jarak bagian, radius, dan ukuran judul ditulis ke `_elementor_data` supaya kelihatan di panel editor. `functions.php` menjaga ukuran galeri `large`, dan `style.css` hanya menangani aturan yang tidak disediakan Elementor (garis bawah judul, tinggi gambar, grid galeri). Konten dan susunan blok tidak diubah.
 
 Pilihan gaya: **Segar & terbuka** (dipilih). Dua alternatif lain, bersih-modern dan biru tua korporat, tidak dipakai.
 
@@ -46,9 +46,11 @@ Pilihan gaya: **Segar & terbuka** (dipilih). Dua alternatif lain, bersih-modern 
 ## Status implementasi
 
 - Filter ukuran galeri dan perbaikan `src` galeri yang tersimpan di cache Elementor ada di `functions.php`.
-- Gaya dan kotak gambar sudah disesuaikan di `style.css` tanpa menambah berkas baru.
+- Warna, jarak 64 px, lebar 1120 px, radius, dan ukuran judul ada di pengaturan Elementor halaman 4–8; CSS Elementor-nya sudah diregenerasi. Sumber pengaturan itu ada di `_elementor_data` database lokal dan remote, sedangkan `post-4.css` sampai `post-8.css` di repo adalah artefak hasil regenerasi.
+- `style.css` hanya menyisakan aturan yang tidak dikelola Elementor: garis bawah judul, tinggi hero/produk/tim, dan grid galeri.
 - Enam halaman lokal sudah dicek pada 1280×900 dan 390×844: tidak ada overflow horizontal, gambar termuat, ukuran gambar seragam.
 - GitHub sudah menerima perubahan ini di `main`.
 - Tautan yang mengikuti perubahan sudah live di `https://gocl-projeknabil.vercel.app`. Mirror statisnya memakai `style.css` yang sama dengan lokal dan berkas gambar ukuran penuh.
 - Enam halaman di URL tersebut terverifikasi HTTP 200 pada 1280×900 dan 390×844: tanpa overflow horizontal, console bersih, galeri tanpa thumbnail, ukuran gambar seragam.
-- Domain WordPress lama `https://projeknabil.latihanwebdesain.my.id/` sudah ikut berubah. `style.css` dan `functions.php` diunggah ke tema aktif dan hash remote sama dengan lokal. Enam halaman terverifikasi di 1280×900 dan 390×844 tanpa overflow, console bersih, gambar penuh, dan ukuran seragam.
+- Domain WordPress lama `https://projeknabil.latihanwebdesain.my.id/` sudah ikut berubah. `style.css`, `functions.php`, dan CSS Elementor halaman 4–8 diunggah ke tema aktif dan hash remote sama dengan lokal. Data Elementor remote diperbarui lewat helper sementara yang sudah dihapus; backup `_elementor_data` disimpan di luar repo.
+- Kedua tautan terverifikasi ulang setelah perubahan Elementor: enam halaman balas HTTP 200 di 1280×900 dan 390×844, tanpa overflow horizontal, console bersih, judul 40/30/20 px desktop dan 28/24/18 px mobile, tombol `#1c6bb0` radius 10 px, gambar radius 14 px, serta tinggi produk seragam 200/180 px.
