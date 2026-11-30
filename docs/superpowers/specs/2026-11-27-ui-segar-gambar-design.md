@@ -51,4 +51,4 @@ Pilihan gaya: **Segar & terbuka** (dipilih). Dua alternatif lain, bersih-modern 
 - GitHub sudah menerima perubahan ini di `main`.
 - Tautan yang mengikuti perubahan sudah live di `https://gocl-projeknabil.vercel.app`. Mirror statisnya memakai `style.css` yang sama dengan lokal dan berkas gambar ukuran penuh.
 - Enam halaman di URL tersebut terverifikasi HTTP 200 pada 1280×900 dan 390×844: tanpa overflow horizontal, console bersih, galeri tanpa thumbnail, ukuran gambar seragam.
-- Domain WordPress lama `https://projeknabil.latihanwebdesain.my.id/` belum berubah karena kredensial FTP/cPanel belum tersedia.
+- Domain WordPress lama `https://projeknabil.latihanwebdesain.my.id/` sudah ikut berubah. `style.css` dan `functions.php` diunggah ke tema aktif dan hash remote sama dengan lokal. Enam halaman terverifikasi di 1280×900 dan 390×844 tanpa overflow, console bersih, gambar penuh, dan ukuran seragam.

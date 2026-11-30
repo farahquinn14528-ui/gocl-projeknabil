@@ -78,7 +78,7 @@ Suntikkan isi `style.css` ke halaman live lewat browser dan ganti `src` galeri k
 **Interfaces:**
 - Consumes: hasil Task 1 dan Task 2.
 
-- [ ] **Step 1: Unggah dua file ke hosting** (tidak dijalankan; kredensial FTP/cPanel belum tersedia)
+- [x] **Step 1: Unggah dua file ke hosting** (dijalankan via FTP ke `public_html/projeknabil/wp-content/themes/gocl-pemula/`)
 
 Run: `curl -T` ke `ftp://latihanwebdesain.my.id/wp-content/themes/gocl-pemula/style.css` dan `.../functions.php` memakai kredensial dari environment variable. Jangan menulis kredensial ke file atau log.
 
@@ -101,4 +101,4 @@ Jalankan review mandiri terhadap diff dan bandingkan hasil live dengan spec.
 - [x] **Step 5: Publish link yang mengikuti perubahan**
 
 Run: `hosting-deploy.ps1 -Mode full -Project ...\gocl-projeknabil\static -Provider vercel -Approve` setelah mirror statis disinkronkan dengan CSS lokal dan berkas gambar ukuran penuh.
-Expected: Production `https://gocl-projeknabil.vercel.app` balas HTTP 200 dan enam halaman lolos cek desktop serta mobile. Domain lama tetap menunggu kredensial FTP/cPanel.
+Expected: Production `https://gocl-projeknabil.vercel.app` balas HTTP 200 dan enam halaman lolos cek desktop serta mobile. Domain lama `https://projeknabil.latihanwebdesain.my.id/` juga sudah diperbarui lewat FTP dan lolos verifikasi yang sama.
