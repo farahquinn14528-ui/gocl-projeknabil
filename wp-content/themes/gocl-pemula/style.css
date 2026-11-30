@@ -32,6 +32,12 @@ a:hover {
 	color: #147d76;
 }
 
+a,
+button,
+.elementor .elementor-button {
+	transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
 h1,
 h2,
 h3,
@@ -293,6 +299,13 @@ p {
 	border: 1px solid #e1ece8;
 	border-radius: 14px;
 	padding: 12px;
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.elementor-6 .elementor-element-c412a70 .gocl-product:hover,
+.elementor-68 .elementor-element-c412a70 .gocl-product:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(20, 125, 118, 0.08);
 }
 
 .elementor-6 .elementor-element-c412a70 .gocl-product .widget-image-caption,
@@ -420,5 +433,21 @@ p {
 	.elementor-6 .elementor-element-c412a70 .gocl-product img[src*="produk-"],
 	.elementor-68 .elementor-element-c412a70 .gocl-product img[src*="produk-"] {
 		height: 180px !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	a,
+	button,
+	.elementor .elementor-button,
+	.elementor-6 .elementor-element-c412a70 .gocl-product,
+	.elementor-68 .elementor-element-c412a70 .gocl-product {
+		transition: none;
+	}
+
+	.elementor-6 .elementor-element-c412a70 .gocl-product:hover,
+	.elementor-68 .elementor-element-c412a70 .gocl-product:hover {
+		transform: none;
+		box-shadow: none;
 	}
 }
