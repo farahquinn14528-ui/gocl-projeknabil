@@ -80,6 +80,10 @@ p {
 	text-decoration: none;
 }
 
+.topbar .gocl-lang {
+	margin-left: 12px;
+}
+
 /* Header */
 .site-header {
 	padding: 26px 0;
@@ -270,7 +274,7 @@ p {
 	margin-bottom: 24px;
 }
 
-.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
+.gocl-home .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
 	height: 420px !important;
 	object-fit: cover;
 }
@@ -321,7 +325,7 @@ p {
 
 /* Layar kecil */
 @media (max-width: 900px) {
-	.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
+	.gocl-home .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
 		height: 300px !important;
 	}
 
@@ -332,7 +336,7 @@ p {
 }
 
 @media (max-width: 600px) {
-	.page-id-4 .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
+	.gocl-home .elementor > .e-con.e-parent:first-child .elementor-widget-image img {
 		height: 240px !important;
 	}
 

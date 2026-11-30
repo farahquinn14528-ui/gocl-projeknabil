@@ -5,6 +5,10 @@
  * @package gocl-pemula
  */
 $gocl_assets = get_stylesheet_directory_uri() . '/assets';
+$gocl_is_id = gocl_is_id();
+$gocl_pair = gocl_pair_url();
+$gocl_id_url = $gocl_is_id ? get_permalink() : $gocl_pair;
+$gocl_en_url = $gocl_is_id ? $gocl_pair : get_permalink();
 ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -20,6 +24,7 @@ $gocl_assets = get_stylesheet_directory_uri() . '/assets';
 <div class="topbar">
 	<div class="wrap">
 		<a href="https://smmp.gocl.co.id/" target="_blank" rel="noopener">Project Portal</a>
+		<span class="gocl-lang"><a href="<?php echo esc_url( $gocl_id_url ); ?>">ID</a> | <a href="<?php echo esc_url( $gocl_en_url ); ?>">EN</a></span>
 	</div>
 </div>
 
@@ -37,7 +42,7 @@ $gocl_assets = get_stylesheet_directory_uri() . '/assets';
 		<?php
 		wp_nav_menu(
 			array(
-				'theme_location' => 'utama',
+				'theme_location' => $gocl_is_id ? 'utama-id' : 'utama-en',
 				'container'      => false,
 				'menu_class'     => 'menu',
 			)
